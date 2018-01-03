@@ -14,7 +14,7 @@ Aplicação web e mobile voltada para controle, doação e empréstimo de livros
 
 # Índice
 
-[Instalação](https://github.com/matheuscr30/LibraryFree/wiki/Instalação)   
-[Contribuindo](https://github.com/matheuscr30/LibraryFree/wiki/Contribuindo)  
-[Testando a API](https://github.com/matheuscr30/LibraryFree/wiki/Testando)  
-[Documentação da API](https://github.com/matheuscr30/LibraryFree/wiki/Documentação-API)
+[Instalação](https://github.com/matheuscr30/IOT/wiki/Instalação)   
+[Contribuindo](https://github.com/matheuscr30/IOT/wiki/Contribuindo)  
+[Testando a API](https://github.com/matheuscr30/IOT/wiki/Testando)  
+[Documentação da API](https://github.com/matheuscr30/IOT/wiki/Documentação-API)
