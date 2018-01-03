@@ -1,10 +1,10 @@
-Existem duas maneiras de testar uma API RESTful: por linha de comando ou utilizando ferramentas gráficas como **Postman** e **Advanced Rest Client**.
+Existem três maneiras de testar a API: por linha de comando, utilizando ferramentas gráficas como **Postman** e **Advanced Rest Client**, ou utilizando da aplicação Web localizada na pasta IOT/web.
 
 # Via linha de comando
 
 O comando ```curl``` pode ser utilizado para enviar requisições HTTP para uma determinada URL. Sua sintaxe é a seguinte:
 
-``` $ curl -u USERAME:PASSWORD -H "Content-Type: application/json" -d '{"key": "value", "key": "value"}' -X GET/POST/PUT/DELETE -i http://localhost:5000/RESOURCE_URI ```
+``` $ curl -H "Content-Type: application/json" -d '{"key": "value", "key": "value"}' -X GET/POST/PUT/DELETE -i http://localhost:5000/RESOURCE_URI ```
 
 ### Exemplos de requisições:
 
