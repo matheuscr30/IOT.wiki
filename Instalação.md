@@ -1,4 +1,6 @@
-*API
+
+#API
+
 Para instalar e executar, siga os seguintes passos:  
 
 1. Clone o repositório  
