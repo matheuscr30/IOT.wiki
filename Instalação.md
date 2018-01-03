@@ -3,7 +3,7 @@
 
 Para instalar e executar, siga os seguintes passos:  
 
-1. Instale o NodeJs e o Npm 
+1. Instale o NodeJs e o Npm
         ```
         $ sudo apt install nodejs npm
         ```
