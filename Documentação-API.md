@@ -5,17 +5,6 @@
 * [RF2: Modify User](#rf2-modify-user)
 * [RF3: Register/View Books](#rf3-registerview-books)
 * [RF4: Update/read books](#rf4-updateread-books)
-* [RF5: Create/read organizations](#rf5-createread-organizations)
-* [RF6: Update/read organization](#rf6-updateread-organization)
-* [RF7: Verify book’s availability](#rf7-verify-books-availability)
-* [RF8: Request a book loan](#rf8-request-a-book-loan)
-* [RF9: Respond to a request](#rf9-respond-to-a-request)
-* [RF10: Book’s return](#rf10-books-return)
-* [RF11: Request change of return date](#rf11-request-change-of-return-date)
-* [RF12: Respond to change of return date](#rf12-respond-to-change-of-return-date)
-* [RF13: Create user’s feedbacks](#rf13-create-users-feedbacks)
-* [RF14: Read/Delete user’s feedbacks](#rf14-readdelete-users-feedbacks)
-* [RF15: Create/read user’s wishlist](#rf15-createread-users-wishlist)
 
 # Definições
 
