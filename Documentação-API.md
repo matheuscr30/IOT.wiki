@@ -1,88 +1,18 @@
 # Índice
 
-* [RF0: User authentication](#rf0-user-authentication)  
+* [RF0: ](#rf0-user-authentication)  
 * [RF1: Register/View User](#rf1-registerview-user)  
 * [RF2: Modify User](#rf2-modify-user)
 * [RF3: Register/View Books](#rf3-registerview-books)
 * [RF4: Update/read books](#rf4-updateread-books)
-
-# Definições
-
-**ReturnUser**:  
-{  
-"name": STRING,  
-"email": STRING,  
-"city": STRING,  
-"phone": STRING,  
-"avatar": ?,  
-"organization": **Organization**  
-}
-
-**ModifyUser**:  
-{  
-"name": STRING, *required*  
-"email": STRING, *required*  
-"password": STRING, *required*  
-"city": STRING,    
-"phone": STRING,  
-"avatar": ?  
-}
-
-**Organization**:  
-{  
-"name": STRING, *required*  
-"description": STRING,  
-"email" STRING,
-"managers": LIST(**User**) *list of ID’s to receive*  
-}
-
-**Book**:  
-{  
-"title": STRING, *required*  
-"subtitle: STRING,  
-"isbn10": STRING,  
-"isbn13": STRING,  
-"avatarBase64": STRING,  
-"avatarUrl": STRING,  
-"synopsis": STRING,  
-"publisher": STRING, *required*  
-"publisherDate": STRING,  
-"description": STRING,
-"authors": LIST(**STRING**),  
-"categories": LIST(**STRING**),  
-"edition": INTEGER,  
-"year": INTEGER,  
-"language": STRING,   
-"user_id": INTEGER,  
-"organization_id": INTEGER,  
-}
-
-**Feedback**:  
-{  
-"transaction_id": INTEGER, *book return transaction id (required)*  
-"user": choice {"Owner", "User"}, *user type (required)*  
-"user_evaluation": INTEGER, *required*  
-"time_evaluation": INTEGER,  
-"book_evaluation": INTEGER,  
-"interaction_evaluation": INTEGER,  
-"comments": STRING  
-}
-
-**Wish**:  
-{  
-"id": INTEGER,  
-"isbn10": STRING,  
-"isbn13": STRING,  
-"title": STRING  
-}
 
 # Return Description
 
 All responses *MUST* follow the same pattern:
 
 {  
-"message": "Error message", *in case of error*  
-"data": {} / []  
+"response" : "200", *http status*
+"error": "Error message", *in case of error*  
 }
 
 # PATH Description
