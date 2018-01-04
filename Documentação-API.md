@@ -11,7 +11,7 @@
 All responses *MUST* follow the same pattern:
 
 {  
-"response" : "200", *http status* 
+"response" : "200", *http status*   
 "error": "Error message", *in case of error*  
 }
 
