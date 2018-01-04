@@ -20,3 +20,5 @@ O [Postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggeh
  
 O arquivo [(1)](https://gist.github.com/matheuscr30/b1edef464dd63deceabc7fb194ea88ef) contém várias requisições e configurações prontas para a API do IOT. 
 Para utilizá-los faça a importação dos arquivos em seu Postman local, altere o ambiente para ``` IOT ```, escolha a requisição a ser enviada e em seguida pressione **Send**.
+
+# Aplicação Web
