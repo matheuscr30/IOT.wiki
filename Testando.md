@@ -4,15 +4,15 @@ Existem três maneiras de testar a API: por linha de comando, utilizando ferrame
 
 O comando ```curl``` pode ser utilizado para enviar requisições HTTP para uma determinada URL. Sua sintaxe é a seguinte:
 
-``` $ curl -H "Content-Type: application/json" -d '{"key": "value", "key": "value"}' -X GET/POST/PUT/DELETE -i http://localhost:5000/RESOURCE_URI ```
+``` $ curl -H "Content-Type: application/json" -d '{"key": "value", "key": "value"}' -X GET/POST/PUT/DELETE -i http://localhost:3000/RESOURCE_URI ```
 
 ### Exemplos de requisições:
 
-* Criar um usuário  
-``` $ curl -H "Content-Type: application/json" -d '{"name": "John Doe", "email": "john@doe.com", "password": "1234", "city": "Test", "phone": "12345678"}' -X POST -i http://localhost:5000/api/v1/users ```
+* Desligar o Sensor de Presença  
+``` $ curl -H "Content-Type: application/json" -d '{"option": "off"}' -X POST -i http://localhost:3000/api/presenca ```
 
-* Pegar informações de um livro  
-``` $ curl -u "john@doe.com":"1234" -X GET -i http://localhost:5000/api/v1/books/1 ```
+* Ligar a Lampada 1  
+``` $ curl -H "Content-Type: application/json" -d '{"option": "on"}' -X POST -i http://localhost:3000/api/lampadas/0 ```
 
 # Utilizando uma ferramenta
 
