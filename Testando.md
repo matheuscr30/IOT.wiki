@@ -23,4 +23,5 @@ Para utilizá-los faça a importação dos arquivos em seu Postman local, altere
 
 # Aplicação Web
 
-O
+A Aplicação Web precisa ser instalada e inicializada aonde o passo-a-passo está disponivel [aqui](https://github.com/matheuscr30/IOT/wiki/Instalação).
+Depois da instalação é só acessar no http://localhost:1500 
