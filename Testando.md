@@ -22,3 +22,5 @@ O arquivo [(1)](https://gist.github.com/matheuscr30/b1edef464dd63deceabc7fb194ea
 Para utilizá-los faça a importação dos arquivos em seu Postman local, altere o ambiente para ``` IOT ```, escolha a requisição a ser enviada e em seguida pressione **Send**.
 
 # Aplicação Web
+
+O
