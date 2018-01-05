@@ -39,43 +39,25 @@ All responses *MUST* follow the same pattern:
 * **PATH**: /api/lampadas/\<id\> 
 * **GET**:  
     * **RESPONSES**:
-     * **200**: *Returns the state of the lamp with id = <id>*
+     * **200**: *Returns the state of the lamp with id = \<id\>*
      * **400**: *Invalid Lamp Id*
 
 ### RF2: Turn On/Off Presence Sensor
 
-* **DESCRIPTION**: *Modifies any field in a user's registry*  
-* **PATH**: /api/v1/users/\<id\>  
-* **GET**:  
-    * **Authentication Required**  
-    * **RESPONSES**:  
-     * **200**: *Returns the user with id = \<id\> or null*  
+* **PATH**: /api/presenca  
+* **POST**:  
 **PARAMETERS**:  
 {  
-ReturnUser  
+"option": STRING  
 }  
-     * **404**: *The object you are looking for was not found*
-* **PUT**:  
-    * **Authentication Required**  
+* **RESPONSES**:
+    * **200**: *Presence Sensor modified*  
+    * **400**: *Invalid Arguments*  
 **PARAMETERS**:  
 {  
-ModifyUser  
+"response": INT REQUIRE
+"error": STRING  
 }  
-    * **RESPONSES**:  
-     * **200**: *Modified user*  
-**PARAMETERS**:  
-{  
-ReturnUser  
-}  
-     * **401**: *You are not authorized to access this area*  
-     * **404**: *The object you are looking for was not found*  
-     * **500**: *Unexpected error*  
-* **DELETE**:  
-    * **Authentication Required**
-    * **RESPONSES**:  
-     * **204**: *User removed*  
-     * **401**: *You are not authorized to access this area*  
-     * **404**: *The object you are looking for was not found*
 
 ### RF3: Read Presence Sensor State
 
