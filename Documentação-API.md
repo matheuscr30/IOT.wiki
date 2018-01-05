@@ -13,13 +13,14 @@ All responses *MUST* follow the same pattern:
 {  
 "response" : "200", *http status*   
 "error": "Error message", *in case of error*  
+"state" : "0", *
 }
 
 # PATH Description
 
-### RF0: User authentication
+### RF0: Turn On/Off Lamps
 
-* **PATH**: /api/v1/tokens  
+* **PATH**: /api/lampadas/\<id\>  
 * **GET**:  
 **PARAMETERS**:  
 {  
@@ -27,7 +28,7 @@ All responses *MUST* follow the same pattern:
 "password": STRING  
 }  
 * **RESPONSES**:
-    * **200**: *Authenticated*  
+    * **200**: *Authe*  
 **PARAMETERS**:  
 {  
 "token": STRING  
