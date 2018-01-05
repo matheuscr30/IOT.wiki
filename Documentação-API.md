@@ -1,10 +1,9 @@
 # Índice
 
 * [RF0: Turn On/Off Lamps](#rf0-turn-onoff-lamps)  
-* [RF1: Register/View User](#rf1-registerview-user)  
-* [RF2: Modify User](#rf2-modify-user)
-* [RF3: Register/View Books](#rf3-registerview-books)
-* [RF4: Update/read books](#rf4-updateread-books)
+* [RF1: Read Lamp State](#rf1-read-lamp-state)  
+* [RF2: Turn On/Off Presence Sensor](#rf2-turn-onoff-presence-sensor)
+* [RF3: Read Presence Sensor State](#rf3-read-presence-sensor-state)
 
 # Return Description
 
@@ -13,7 +12,7 @@ All responses *MUST* follow the same pattern:
 {  
 "response" : "200", *http status*   
 "error": "Error message", *in case of error*  
-"state" : "0", *
+"state" : "0", *in case of GET"
 }
 
 # PATH Description
@@ -24,8 +23,7 @@ All responses *MUST* follow the same pattern:
 * **GET**:  
 **PARAMETERS**:  
 {  
-"email": STRING,  
-"password": STRING  
+"option": STRING  
 }  
 * **RESPONSES**:
     * **200**: *Authe*  
