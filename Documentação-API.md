@@ -1,6 +1,6 @@
 # Índice
 
-* [RF0: ](#rf0-user-authentication)  
+* [RF0: Turn On/Off Lamps](#rf0-turn-onoff-lamps)  
 * [RF1: Register/View User](#rf1-registerview-user)  
 * [RF2: Modify User](#rf2-modify-user)
 * [RF3: Register/View Books](#rf3-registerview-books)
