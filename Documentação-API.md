@@ -20,52 +20,29 @@ All responses *MUST* follow the same pattern:
 ### RF0: Turn On/Off Lamps
 
 * **PATH**: /api/lampadas/\<id\>  
-* **GET**:  
+* **POST**:  
 **PARAMETERS**:  
 {  
 "option": STRING  
 }  
 * **RESPONSES**:
-    * **200**: *Authe*  
+    * **200**: *Lamp modified*  
+    * **400**: *Invalid Arguments*  
 **PARAMETERS**:  
 {  
-"token": STRING  
+"response": INT REQUIRE
+"error": STRING  
 }  
-    * **401**: *User not authenticated*  
-    * **500**: *Unexpected error*
 
-### RF1: Register/View User
+### RF1: Read Lamp State
 
-* **DESCRIPTION**: Register user, if the registration is complete is scored in gamefication.  
-* **PATH**: /api/v1/users  
+* **PATH**: /api/lampadas/\<id\> 
 * **GET**:  
-    * **Authetication Required**  
     * **RESPONSES**:
-     * **200**: *Returns all users*
-     * **401**: *You are not authorized to access this area*
-* **POST**:  
-**PARAMETERS**:  
-{  
-"name": STRING,	*required*  
-"email": STRING, *required*  
-"password": STRING, *required*  
-"city": STRING,  
-"phone": STRING  
-}  
-    * **RESPONSES**:  
-     * **201**: *User registered successfully*  
-     * **409**: *User already exists*  
-     * **503**: *Could'nt complete the request*  
+     * **200**: *Returns the state of the lamp with id = <id>*
+     * **400**: *Invalid Lamp Id*
 
-**PARAMETERS**:  
-{  
-ReturnUser  
-}  
-     * **201**: *User registered successfully*  
-     * **409**: *User already exists*  
-     * **503**: *Couldn’t complete the request*
-
-### RF2: Modify User
+### RF2: Turn On/Off Presence Sensor
 
 * **DESCRIPTION**: *Modifies any field in a user's registry*  
 * **PATH**: /api/v1/users/\<id\>  
@@ -100,7 +77,7 @@ ReturnUser
      * **401**: *You are not authorized to access this area*  
      * **404**: *The object you are looking for was not found*
 
-### RF3: Register/View Books
+### RF3: Read Presence Sensor State
 
 * **PATH**: /api/v1/books  
 * **GET**:  
