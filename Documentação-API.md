@@ -12,7 +12,7 @@ All responses *MUST* follow the same pattern:
 {  
 "response" : "200", *http status*   
 "error": "Error message", *in case of error*  
-"state" : "0", *in case of GET"
+"state" : "0", *in case of GET*
 }
 
 # PATH Description
