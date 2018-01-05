@@ -30,7 +30,7 @@ All responses *MUST* follow the same pattern:
     * **400**: *Invalid Arguments*  
 **PARAMETERS**:  
 {  
-"response": INT REQUIRE
+"response": INT REQUIRE   
 "error": STRING  
 }  
 
@@ -55,66 +55,14 @@ All responses *MUST* follow the same pattern:
     * **400**: *Invalid Arguments*  
 **PARAMETERS**:  
 {  
-"response": INT REQUIRE
+"response": INT REQUIRE   
 "error": STRING  
 }  
 
 ### RF3: Read Presence Sensor State
 
-* **PATH**: /api/v1/books  
+* **PATH**: /api/presenca   
 * **GET**:  
-**PARAMETERS**:  
-{  
-'title': STRING,  
-'subtitle': STRING,  
-'isbn10': STRING,  
-'isbn13': STRING,  
-'authors': LIST(**STRING**),  
-'publisher': STRING,  
-'publisherDate': STRING,  
-'categories': LIST(**STRING**),  
-'edition': INTEGER,  
-'year': INTEGER,  
-'language': STRING,  
-'user_id': INTEGER,  
-'organization_id': INTEGER,  
-'loan': STRING,    **Anything written here will make him search for books that are borrowed**  
-}  
-    * **RESPONSES**:  
-     * **200**: *All the books on the platform were returned or all those that meet the parameters passed to the search*  
-**PARAMETERS**:  
-{  
-Book  
-}  
-     * **500**: *Unexpected error*  
-* **POST**:  
-    * **Authentication Required**  
-**PARAMETERS**:  
-{  
-'title': STRING,  
-'subtitle': STRING,  
-'isbn10': STRING,  
-'isbn13': STRING,  
-'avatarBase64': STRING,  
-'avatarUrl': STRING,  
-'synopsis': STRING,  
-'publisher': STRING,  
-'publisherDate': STRING,  
-'description': STRING,  
-'authors': LIST(**STRING**),  
-'categories': LIST(**STRING**),  
-'edition': INTEGER,  
-'year': INTEGER,  
-'language': STRING,  
-'user_id': INTEGER,  
-'organization_id': INTEGER,  
-}  
-    * **RESPONSES**:  
-     * **200**: *Book created successfully*  
-**PARAMETERS**:  
-{  
-Book  
-}  
-     * **300**: *ISBN not found*  
-     * **409**: *Book already exists*  
-     * **500**: *Unexpected error*
+    * **RESPONSES**:
+     * **200**: *Returns the state of the Presence Sensor*
+     * **400**: *Unexpected error*
